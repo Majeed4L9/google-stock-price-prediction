@@ -197,9 +197,10 @@ df_ml2['STD5'] = df_ml2['Close'].rolling(window=5).std()
 
 • Structural Limitation of Tree Ensembles: Even after Grid Search tuning (n\_estimators, max\_depth, min\_samples\_split), Random Forest remained capped at an RMSE of $15.27, confirming that tree-based regressors require stationary target transformations (such as predicting daily returns instead of raw prices) to handle upward-trending stocks.
 
+---
 
 
-What I Learned
+# What I Learned
 
 
 
@@ -213,7 +214,7 @@ Throughout this project, I deepened my understanding of financial time series fo
 
 
 
-Insights
+# Insights
 
 
 
@@ -227,7 +228,7 @@ This project highlighted several core takeaways for financial forecasting:
 
 
 
-Challenges I Faced
+# Challenges I Faced
 
 
 
@@ -241,7 +242,7 @@ This project came with valuable technical learning moments:
 
 
 
-Conclusion
+# Conclusion
 
 
 
