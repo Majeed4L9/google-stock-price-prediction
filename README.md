@@ -2,7 +2,7 @@
 
 Welcome to my analysis and forecasting project on Google (`GOOGL`) stock closing prices. This project was created to explore how traditional statistical time series methods compare against supervised machine learning models when predicting financial market trends over nearly a decade (January 2015 – December 2024).
 
-The data sourced from Kaggle's [Google Stock Prices (2015–2024) dataset](https://kaggle.com) provides 2,516 daily trading observations containing `Open`, `High`, `Low`, `Close`, and `Volume` metrics. Through a structured Python workflow, I evaluate baseline smoothing techniques alongside feature-engineered machine learning models using Root Mean Squared Error (RMSE).
+The data sourced from Kaggle's [Google Stock Prices (2015–2024) dataset](https://www.kaggle.com/datasets/youssefelebiary/google-stock-prices-2015-2024/data) provides 2,516 daily trading observations containing `Open`, `High`, `Low`, `Close`, and `Volume` metrics. Through a structured Python workflow, I evaluate baseline smoothing techniques alongside feature-engineered machine learning models using Root Mean Squared Error (RMSE).
 
 # The Questions
 
